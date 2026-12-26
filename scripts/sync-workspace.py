@@ -120,7 +120,11 @@ def restore(manifest: dict, skip_edk2_submodules: bool) -> int:
             print(f"SKIP checkout for {rel}: working tree has local changes")
             continue
         print(f"==> Syncing submodule {rel} -> {target_sha[:10]} ({sync_branch})")
-        subprocess.run(["git", "-C", str(repo_dir), "fetch", fork_url, "+refs/heads/*:refs/remotes/fork/*"], check=True)
+        r = subprocess.run(["git", "-C", str(repo_dir), "fetch", fork_url, "+refs/heads/*:refs/remotes/fork/*"], check=False)
+        if r.returncode != 0:
+            fallback_url = fork_url.replace("https://github.com/zus12873/", "https://github.com/UniXNU/")
+            print(f"fork fetch failed; trying upstream {fallback_url}")
+            subprocess.run(["git", "-C", str(repo_dir), "fetch", fallback_url, "+refs/heads/*:refs/remotes/fork/*"], check=True)
         subprocess.run(["git", "-C", str(repo_dir), "checkout", target_sha], check=True)
 
     return verify(manifest, check_remote=False)
