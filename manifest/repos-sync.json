@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "synced_at": "2026-12-19",
-  "sync_branch": "huanmeng/main",
+  "synced_at": "2026-12-23",
+  "sync_branch": "huanmeng/20261223",
   "target_device": "Xiaomi Pad 6S Pro (sheng, SM8550, 12 GiB DRAM)",
   "target_os": "macOS 27.3 (profile macos-27.3-26C5035r)",
-  "latest_milestone": "cd88dp6-16k (native 16 KiB CPU / 4 KiB GPU hybrid pages, USB-C DP Alt-Mode external display, Weather VFX clouds, CoreImage HDR >255B DAGs)",
+  "latest_milestone": "huanmeng/20261223 public branch heads (cd88dp6 lineage)",
   "workspace_repo": "https://github.com/zus12873/unixnu-huanmeng.git",
   "repositories": [
     {
@@ -14,8 +14,8 @@
       "upstream_url": "https://github.com/UniXNU/UniXNU.git",
       "fork_url": "https://github.com/zus12873/UniXNU.git",
       "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "716bf7aa7ca58e9b3483d4f2b3bf3841b6c5daaa",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "cc2d2cff742a9bd0a578c183eef6de05d22b61bb",
       "ahead_of_upstream": 158,
       "summary": "Core UniXNU build system, macOS 27.3 16 KiB/4 KiB hybrid profile, 16K dyld/fsck CS revalidation fix (PR #398), /Library/Apple materialization + trackpad gesture self-heal + MusicBridge trun data_offset (PR #399), AirDrop/AirPlay defaults (PR #354), and Music.app Widevine bridge (PR #334)"
     },
@@ -26,8 +26,8 @@
       "upstream_url": "https://github.com/UniXNU/UniXNU-sheng.git",
       "fork_url": "https://github.com/zus12873/UniXNU-sheng.git",
       "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "367aba21016358c0ad2ce2d08fef32a514ab0136",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d076e96b204955999bf09b521d96bdb5aa320cd2",
       "ahead_of_upstream": 342,
       "summary": "Xiaomi Pad 6S Pro (sheng, SM8550, 12 GiB) cd88dp6-16k board package: native USB-C DP Alt-Mode & DPU 9.0 external display (PR #222), Weather/WeatherWidget vmm-hide + AppPredictionClient + panel wake hardening + PSCI 0x40000004 default + GPU GX MMIO/IRQ guards (PR #224), MTCompactV7 trackpad (PR #179), battery smart_chg bypass (PR #174), and 12 GiB local config"
     },
@@ -38,8 +38,8 @@
       "upstream_url": "https://github.com/UniXNU/UniXNU-sm8550-common.git",
       "fork_url": "https://github.com/zus12873/UniXNU-sm8550-common.git",
       "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "2dc650ca76ae38715cd0712e60a44b14fe251745",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "1c97c2882f24ddc1272aedeeaae31ce715bce26d",
       "ahead_of_upstream": 0,
       "summary": "Shared SM8550 SoC definitions pinned by cd88dp6-16k"
     },
@@ -50,8 +50,8 @@
       "upstream_url": "https://github.com/UniXNU/uefi-sheng.git",
       "fork_url": "https://github.com/zus12873/uefi-sheng.git",
       "upstream_branch": "sheng",
-      "sync_branch": "huanmeng/main",
-      "commit": "ec496e3ff2d4edf7df3fb06800397f44d776820c",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "259f92d74f14ff0fadb9cf16f95787da4f9ac39e",
       "ahead_of_upstream": 5,
       "summary": "Mu-Silicium UEFI firmware for sheng with 12 GiB dynamic ABL memory map derivation and 9 GiB window reclaim (10.32 GiB usable RAM)"
     },
@@ -62,8 +62,8 @@
       "upstream_url": "https://github.com/UniXNU/NativeMetal.git",
       "fork_url": "https://github.com/zus12873/NativeMetal.git",
       "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "075856095fb2deae8e5b3e92da80a7fcae8124ed",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "40ca63fee5a90b91495782f2179745068982b475",
       "ahead_of_upstream": 13,
       "summary": "Native Adreno 740 Metal driver stack: >255B CoreImage HDR DAG names, Metal 3 indirect argument buffer encoder/layout for VFX/Weather, FP16 FTZ div widening, amplification_id/cmpxchg.weak, A740 FLUSH_PER_OVERLAP + Tier-2 null desc/clamp, and compute-only MTLHeap TILED_6_3 (PR #81)"
     },
@@ -80,196 +80,260 @@
       "summary": "UniXNU cross-session technical documentation mirror tracking upstream/main (companion PR #13 open)"
     },
     {
-      "path": "UniXNU/drivers/Adreno740",
-      "kind": "submodule",
-      "repo": "Adreno740",
-      "upstream_url": "https://github.com/UniXNU/Adreno740.git",
-      "fork_url": "https://github.com/zus12873/Adreno740.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "f98fc68f67ba49ccbe8d47200a35bdcb287aace9",
-      "ahead_of_upstream": 13,
-      "summary": "Adreno 740 kernel driver pinned by cd88dp6-16k (16K/4K hybrid ArmSmmu4K, Method 21 SubmitManifestFlex, bounded snapshot() IB scan PR #34, owned-page map)"
-    },
-    {
-      "path": "UniXNU/drivers/AdrenoMetal",
-      "kind": "submodule",
-      "repo": "AdrenoMetal",
-      "upstream_url": "https://github.com/UniXNU/AdrenoMetal.git",
-      "fork_url": "https://github.com/zus12873/AdrenoMetal.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "aa461d29ba9a619cd7c58fca9f54c0e89569c6b8",
-      "ahead_of_upstream": 8,
-      "summary": "Fallback m2v Metal frontend/bridge optimizations, HDR argument encoder support, compact GPU pools"
-    },
-    {
-      "path": "UniXNU/drivers/AppleKeyStoreState",
-      "kind": "submodule",
-      "repo": "AppleKeyStoreState",
-      "upstream_url": "https://github.com/UniXNU/AppleKeyStoreState.git",
-      "fork_url": "https://github.com/zus12873/AppleKeyStoreState.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "c4f2f650e5cb1e1952b995972f38623729d8e3fc",
-      "ahead_of_upstream": 5,
-      "summary": "macOS systemKeychain (-6) exemption, selector 31 aks_get_configuration, and OOL structureOutputDescriptor prepare/complete (PR #4)"
-    },
-    {
-      "path": "UniXNU/drivers/ArmCpu",
-      "kind": "submodule",
-      "repo": "ArmCpu",
-      "upstream_url": "https://github.com/UniXNU/ArmCpu.git",
-      "fork_url": "https://github.com/zus12873/ArmCpu.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "3037d09f03e598f3612143c992a73dbb932a4301",
-      "ahead_of_upstream": 13,
-      "summary": "Post-SMP P-core SPI IRQ routing, PSCI idle parking, debugger rendezvous pre-wake, and PSCI deep-sleep wait"
-    },
-    {
-      "path": "UniXNU/drivers/DarwinBoot",
-      "kind": "submodule",
-      "repo": "DarwinBoot",
-      "upstream_url": "https://github.com/UniXNU/DarwinBoot.git",
-      "fork_url": "https://github.com/zus12873/DarwinBoot.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "6c6709e4ec56a171f59ac8728e2ecb00806c0cc4",
-      "ahead_of_upstream": 2,
-      "summary": "9 GiB DarwinBoot memory window, /chosen/darwinboot-memory-floor, and relocated DxeCore HOB list size recovery"
-    },
-    {
-      "path": "UniXNU/drivers/GopFramebuffer",
-      "kind": "submodule",
-      "repo": "GopFramebuffer",
-      "upstream_url": "https://github.com/UniXNU/GopFramebuffer.git",
-      "fork_url": "https://github.com/zus12873/GopFramebuffer.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "572de0f4391d392a3b7b53d4dda159dd0eb320f6",
-      "ahead_of_upstream": 21,
-      "summary": "Hardware DPU VBlank IRQ callback, display-wait GPU DCVS wakeup hint, lock-free ring fence fallback, and panel-off export"
-    },
-    {
-      "path": "UniXNU/drivers/RamBlock",
-      "kind": "submodule",
-      "repo": "RamBlock",
-      "upstream_url": "https://github.com/UniXNU/RamBlock.git",
-      "fork_url": "https://github.com/zus12873/RamBlock.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "91c01ff49d4659878b57ef14bacb4d5e1fae0bca",
-      "ahead_of_upstream": 3,
-      "summary": "4 MiB / 1024-segment transfer limits and pipelined multi-stage readv passthrough"
-    },
-    {
-      "path": "UniXNU/drivers/SoftwareAES",
-      "kind": "submodule",
-      "repo": "SoftwareAES",
-      "upstream_url": "https://github.com/UniXNU/SoftwareAES.git",
-      "fork_url": "https://github.com/zus12873/SoftwareAES.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "94767e2cc32b2f4eebae20c83e003b556bd04cf6",
-      "ahead_of_upstream": 3,
-      "summary": "Per-device FairPlay Streaming key 0x89c derivation and refusal telemetry"
-    },
-    {
-      "path": "UniXNU/kits/ArmSmmu4K",
-      "kind": "submodule",
-      "repo": "ArmSmmu4K",
-      "upstream_url": "https://github.com/UniXNU/ArmSmmu4K.git",
-      "fork_url": "https://github.com/zus12873/ArmSmmu4K.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "16cdcab15f7c62ea8696357817366b474b7ba41a",
-      "ahead_of_upstream": 1,
-      "summary": "4 KiB GPU SMMU stage-1 page table engine for 16 KiB CPU / 4 KiB GPU hybrid mode"
-    },
-    {
-      "path": "UniXNU/kits/XnuPrelink",
-      "kind": "submodule",
-      "repo": "XnuPrelink",
-      "upstream_url": "https://github.com/UniXNU/XnuPrelink.git",
-      "fork_url": "https://github.com/zus12873/XnuPrelink.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "cece654a0d2eb258acd6ec0d221ff0ccf7a47b64",
-      "ahead_of_upstream": 0,
-      "summary": "XNU prelink tooling (tracks upstream/main)"
-    },
-    {
       "path": "UniXNU-sheng/drivers/Ath12kWifi",
       "kind": "submodule",
       "repo": "Ath12kWifi",
-      "upstream_url": "https://github.com/UniXNU/Ath12kWifi.git",
       "fork_url": "https://github.com/zus12873/Ath12kWifi.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "70c9b342e2d2e0aa66dbbe8aacb5bbca9919ad98",
-      "ahead_of_upstream": 59,
-      "summary": "WCN7850 AWDL/AirDrop engine, MHI M3 suspend/resume, nonblocking ROC, HE MCS 12/13 clamp, and high-throughput datapath"
+      "sync_branch": "huanmeng/20261223",
+      "commit": "aa9a1b024ffb5ca782fda6a4f43c23e32f5383af"
     },
     {
       "path": "UniXNU-sheng/drivers/QcaBluetooth",
       "kind": "submodule",
       "repo": "QcaBluetooth",
-      "upstream_url": "https://github.com/UniXNU/QcaBluetooth.git",
       "fork_url": "https://github.com/zus12873/QcaBluetooth.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "0c6cc4565b9d4a4167ea6586c16be071441b4beb",
-      "ahead_of_upstream": 2,
-      "summary": "2.4 GHz Wi-Fi/AWDL LE scan window and duty-cycle coexistence cap"
+      "sync_branch": "huanmeng/20261223",
+      "commit": "2e10ce0cb3282d24ba511dc3ac11b9d108ec2073"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/QcomCamera",
+      "kind": "submodule",
+      "repo": "QcomCamera",
+      "fork_url": "https://github.com/zus12873/QcomCamera.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "e84684dd850a3c9e4bd5dd3c1ed680af861c92af"
     },
     {
       "path": "UniXNU-sheng/drivers/QcomDwc3",
       "kind": "submodule",
       "repo": "QcomDwc3",
-      "upstream_url": "https://github.com/UniXNU/QcomDwc3.git",
       "fork_url": "https://github.com/zus12873/QcomDwc3.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "4d36e0dcb2b5734a902d34d5ecbb92a619c7e659",
-      "ahead_of_upstream": 5,
-      "summary": "PS5169 retimer and QMP COM USB-C DP Alt-Mode coordination hooks, idempotent mode switch, and XDCI HS keepalive (PR #3)"
+      "sync_branch": "huanmeng/20261223",
+      "commit": "61dec8a73bf578217fca406339cb4948a5466fa8"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/QcomIris",
+      "kind": "submodule",
+      "repo": "QcomIris",
+      "fork_url": "https://github.com/zus12873/QcomIris.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d037ff989b174053979275f0cb444811fa397c86"
     },
     {
       "path": "UniXNU-sheng/drivers/ShengHidInput",
       "kind": "submodule",
       "repo": "ShengHidInput",
-      "upstream_url": "https://github.com/UniXNU/ShengHidInput.git",
       "fork_url": "https://github.com/zus12873/ShengHidInput.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "06d783cfaeb5a2020423fe55038ab51aec813229",
-      "ahead_of_upstream": 4,
-      "summary": "Focus Pen & Xiaomi Smart Pen Gen 2 BLE/digitizer support, hover & touch lift/idle fixes"
+      "sync_branch": "huanmeng/20261223",
+      "commit": "57ad33add7ec79c129c0c657307e009c2f09ff3a"
     },
     {
       "path": "UniXNU-sheng/drivers/ShengNovatekTouch",
       "kind": "submodule",
       "repo": "ShengNovatekTouch",
-      "upstream_url": "https://github.com/UniXNU/ShengNovatekTouch.git",
       "fork_url": "https://github.com/zus12873/ShengNovatekTouch.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "c5987b839cee3317afe277fbbc72717b0d28bd93",
-      "ahead_of_upstream": 3,
-      "summary": "Common-mode noise frame isolation, lid/hover reference rebuild, 64-byte frame header peek"
+      "sync_branch": "huanmeng/20261223",
+      "commit": "3a7a0be1334fbebaea5081400e2d5481de4a26b4"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/ShengPreflight",
+      "kind": "submodule",
+      "repo": "ShengPreflight",
+      "fork_url": "https://github.com/zus12873/ShengPreflight.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "9cfc8d2c8d77f2008ba228fa6eff83d2c7ab7fd2"
     },
     {
       "path": "UniXNU-sheng/drivers/ShengUfs",
       "kind": "submodule",
       "repo": "ShengUfs",
-      "upstream_url": "https://github.com/UniXNU/ShengUfs.git",
       "fork_url": "https://github.com/zus12873/ShengUfs.git",
-      "upstream_branch": "main",
-      "sync_branch": "huanmeng/main",
-      "commit": "05f05fde03e9f82c160ceceb044531f4a91bde0b",
-      "ahead_of_upstream": 16,
-      "summary": "16K verified-root PAGE_SIZE alignment (PR #21), UFSHCI AH8 + 4-slot pipelined readv, coherent WCN7850 DMA & multi-slot DPU SMMU windows"
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d9cdb02ce0f9a601224612cbbc791dc71c101801"
+    },
+    {
+      "path": "UniXNU/drivers/Adreno740",
+      "kind": "submodule",
+      "repo": "Adreno740",
+      "fork_url": "https://github.com/zus12873/Adreno740.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "0bd6c5e4528833401bd635224862c3f111587866"
+    },
+    {
+      "path": "UniXNU/drivers/AdrenoMetal",
+      "kind": "submodule",
+      "repo": "AdrenoMetal",
+      "fork_url": "https://github.com/zus12873/AdrenoMetal.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "a28c12ee2abee7ad6297c43f54a2629a6c3c33d1"
+    },
+    {
+      "path": "UniXNU/drivers/AppleKeyStoreState",
+      "kind": "submodule",
+      "repo": "AppleKeyStoreState",
+      "fork_url": "https://github.com/zus12873/AppleKeyStoreState.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "f08daaacce161c5eb462c5fc29fc3aded248e1a9"
+    },
+    {
+      "path": "UniXNU/drivers/ArmCpu",
+      "kind": "submodule",
+      "repo": "ArmCpu",
+      "fork_url": "https://github.com/zus12873/ArmCpu.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "13a27d44b1693cfe9073af6ab6264f8a307eccf7"
+    },
+    {
+      "path": "UniXNU/drivers/ArmDTPlatform",
+      "kind": "submodule",
+      "repo": "ArmDTPlatform",
+      "fork_url": "https://github.com/zus12873/ArmDTPlatform.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "8491e9868afb0571385a875a9c1a4cb3f0dadd18"
+    },
+    {
+      "path": "UniXNU/drivers/ArmVirtPlatform",
+      "kind": "submodule",
+      "repo": "ArmVirtPlatform",
+      "fork_url": "https://github.com/zus12873/ArmVirtPlatform.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d1423a8bceac4be0478a93d9173587111c040084"
+    },
+    {
+      "path": "UniXNU/drivers/DarwinBoot",
+      "kind": "submodule",
+      "repo": "DarwinBoot",
+      "fork_url": "https://github.com/zus12873/DarwinBoot.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d4caa2cfac31975b80b1bd7f2c2e53e25ec55dfa"
+    },
+    {
+      "path": "UniXNU/drivers/GopFramebuffer",
+      "kind": "submodule",
+      "repo": "GopFramebuffer",
+      "fork_url": "https://github.com/zus12873/GopFramebuffer.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "0bf473b11adca6264a81507e8af463fd414ac37c"
+    },
+    {
+      "path": "UniXNU/drivers/NativeIOA2Audio",
+      "kind": "submodule",
+      "repo": "NativeIOA2Audio",
+      "fork_url": "https://github.com/zus12873/NativeIOA2Audio.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "b96ef3d69b65cd8a63dbb682481dc4711539c235"
+    },
+    {
+      "path": "UniXNU/drivers/NativeMetal",
+      "kind": "submodule",
+      "repo": "NativeMetal",
+      "fork_url": "https://github.com/zus12873/NativeMetal.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "40ca63fee5a90b91495782f2179745068982b475"
+    },
+    {
+      "path": "UniXNU/drivers/QcomBaseband",
+      "kind": "submodule",
+      "repo": "QcomBaseband",
+      "fork_url": "https://github.com/zus12873/QcomBaseband.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "22109ca67af785d751fa671517085ed6903aa885"
+    },
+    {
+      "path": "UniXNU/drivers/QcomGeniSpi",
+      "kind": "submodule",
+      "repo": "QcomGeniSpi",
+      "fork_url": "https://github.com/zus12873/QcomGeniSpi.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d73c35bae52f2404477c352239920ca5df8fba01"
+    },
+    {
+      "path": "UniXNU/drivers/QcomSdx70Baseband",
+      "kind": "submodule",
+      "repo": "QcomSdx70Baseband",
+      "fork_url": "https://github.com/zus12873/QcomSdx70Baseband.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "d9af5fa67daa0610aaed5bac454368c83d170ce0"
+    },
+    {
+      "path": "UniXNU/drivers/RamBlock",
+      "kind": "submodule",
+      "repo": "RamBlock",
+      "fork_url": "https://github.com/zus12873/RamBlock.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "847e7207056bd9d2b93543b43cc272fdf6ebf57d"
+    },
+    {
+      "path": "UniXNU/drivers/SoftwareAES",
+      "kind": "submodule",
+      "repo": "SoftwareAES",
+      "fork_url": "https://github.com/zus12873/SoftwareAES.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "f0a748968973a1eb865d431e358cf1be902dbb11"
+    },
+    {
+      "path": "UniXNU/drivers/VirtioMmioBlock",
+      "kind": "submodule",
+      "repo": "VirtioMmioBlock",
+      "fork_url": "https://github.com/zus12873/VirtioMmioBlock.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "4e1013eb8c45077b57f8d38d61b389fe899ea1c3"
+    },
+    {
+      "path": "UniXNU/drivers/VirtioMmioConsole",
+      "kind": "submodule",
+      "repo": "VirtioMmioConsole",
+      "fork_url": "https://github.com/zus12873/VirtioMmioConsole.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "70253216890b2afcaa6333948726f896f84fc757"
+    },
+    {
+      "path": "UniXNU/kits/AdrenoFirmware",
+      "kind": "submodule",
+      "repo": "AdrenoFirmware",
+      "fork_url": "https://github.com/zus12873/AdrenoFirmware.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "20ad3d7aca14bd46aecab6335c780f5413fa054b"
+    },
+    {
+      "path": "UniXNU/kits/AdrenoPM4",
+      "kind": "submodule",
+      "repo": "AdrenoPM4",
+      "fork_url": "https://github.com/zus12873/AdrenoPM4.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "282606b528b2595bc4274ea7490b62b323f35a5f"
+    },
+    {
+      "path": "UniXNU/kits/AirNir",
+      "kind": "submodule",
+      "repo": "AirNir",
+      "fork_url": "https://github.com/zus12873/AirNir.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "69ae6f36124e8fa941351dfc6667f7293d95d797"
+    },
+    {
+      "path": "UniXNU/kits/ArmSmmu4K",
+      "kind": "submodule",
+      "repo": "ArmSmmu4K",
+      "fork_url": "https://github.com/zus12873/ArmSmmu4K.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec"
+    },
+    {
+      "path": "UniXNU/kits/VerifiedRoot",
+      "kind": "submodule",
+      "repo": "VerifiedRoot",
+      "fork_url": "https://github.com/zus12873/VerifiedRoot.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "974f043d0c71ba2e60331483a41c6c6d35274ee3"
+    },
+    {
+      "path": "UniXNU/kits/XnuPrelink",
+      "kind": "submodule",
+      "repo": "XnuPrelink",
+      "fork_url": "https://github.com/zus12873/XnuPrelink.git",
+      "sync_branch": "huanmeng/20261223",
+      "commit": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30"
     }
   ]
 }
