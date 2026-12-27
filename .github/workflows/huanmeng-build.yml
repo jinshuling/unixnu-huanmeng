@@ -94,6 +94,7 @@ jobs:
           RAM_TARGET: ${{ inputs.ram }}
         run: |
           cp ../scripts/package-new.sh scripts/package.sh
+          cp ../scripts/ath12k-fetch-sources-pinned.py drivers/Ath12kWifi/tools/fetch-sources.py
           ./scripts/package.sh --os macos --page-size 16k --ram "$RAM_TARGET" --gpu-backend native --unixnu ../UniXNU --uefi ../uefi-sheng --init-data --skip-extract
 
       - name: Show outputs
