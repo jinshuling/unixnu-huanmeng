@@ -95,6 +95,18 @@ jobs:
         run: |
           cp ../scripts/package-new.sh scripts/package.sh
           cp ../scripts/ath12k-fetch-sources-pinned.py drivers/Ath12kWifi/tools/fetch-sources.py
+          WORK=../UniXNU/out/sheng/macos-27.3-26C5035r/sheng_macos
+          if ! ./scripts/package.sh --os macos --page-size 16k --ram "$RAM_TARGET" --gpu-backend native --unixnu ../UniXNU --uefi ../uefi-sheng --init-data --skip-extract; then
+            if [ ! -f "$WORK/runtime/data.dbr" ]; then
+              DMG=$(ls ../UniXNU/out/ipsw/26C5035r/*.dmg | head -n 1)
+              echo "Creating first-install Data seed from $DMG"
+              sudo python3 "$WORK/tree/scripts/make-macos-data-seed.py" "$DMG" "$WORK/runtime/data.dbr" --gib 210
+            else
+              echo "Package failed after Data seed already exists"
+              exit 1
+            fi
+          fi
+          test -f "$WORK/runtime/data.dbr"
           ./scripts/package.sh --os macos --page-size 16k --ram "$RAM_TARGET" --gpu-backend native --unixnu ../UniXNU --uefi ../uefi-sheng --init-data --skip-extract
 
       - name: Show outputs
