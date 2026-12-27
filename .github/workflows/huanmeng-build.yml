@@ -93,6 +93,7 @@ jobs:
           UNIXNU_ALLOW_MISSING_FIRMWARE: '1'
           RAM_TARGET: ${{ inputs.ram }}
         run: |
+          cp ../scripts/package-new.sh scripts/package.sh
           ./scripts/package.sh --os macos --page-size 16k --ram "$RAM_TARGET" --gpu-backend native --unixnu ../UniXNU --uefi ../uefi-sheng --init-data --skip-extract
 
       - name: Show outputs
